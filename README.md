@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 622 | 31 |
+| 623 | 31 |
 
 ---
 
@@ -15,13 +15,13 @@
 - [*special](#special) (2)
 - [2-sat](#2-sat) (1)
 - [Uncategorized](#uncategorized) (23)
-- [binary search](#binary-search) (57)
+- [binary search](#binary-search) (58)
 - [bitmasks](#bitmasks) (31)
 - [brute force](#brute-force) (108)
 - [chinese remainder theorem](#chinese-remainder-theorem) (1)
 - [combinatorics](#combinatorics) (26)
 - [constructive algorithms](#constructive-algorithms) (119)
-- [data structures](#data-structures) (60)
+- [data structures](#data-structures) (61)
 - [dfs and similar](#dfs-and-similar) (17)
 - [divide and conquer](#divide-and-conquer) (2)
 - [dp](#dp) (74)
@@ -147,6 +147,7 @@
 | 2260D | [Signs of Prefix Sums](https://codeforces.com/contest/2260/problem/D) | Unrated | [C++20 (GCC 13-64)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2260/D%20-%20Signs%20of%20Prefix%20Sums/solution.cpp) |
 | 2271D | [Target Infection](https://codeforces.com/contest/2271/problem/D) | 1700 | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2271/D%20-%20Target%20Infection/solution.cpp) |
 | 2275D | [Precision Alignment](https://codeforces.com/contest/2275/problem/D) | 1300 | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2275/D%20-%20Precision%20Alignment/solution.cpp) |
+| 2289C | [Problem from Ust-Katav](https://codeforces.com/contest/2289/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2289/C%20-%20Problem%20from%20Ust-Katav/solution.cpp) |
 | 2290F | [Value Counters](https://codeforces.com/contest/2290/problem/F) | Unrated | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2290/F%20-%20Value%20Counters/solution.cpp) |
 
 ### bitmasks
@@ -522,6 +523,7 @@
 | 2276E | [Good Substrings](https://codeforces.com/contest/2276/problem/E) | Unrated | [C++20 (GCC 13-64)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2276/E%20-%20Good%20Substrings/solution.cpp) |
 | 2285C | [Max Substitution](https://codeforces.com/contest/2285/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2285/C%20-%20Max%20Substitution/solution.cpp) |
 | 2289B | [Problem from Chebarkul](https://codeforces.com/contest/2289/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2289/B%20-%20Problem%20from%20Chebarkul/solution.cpp) |
+| 2289C | [Problem from Ust-Katav](https://codeforces.com/contest/2289/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2289/C%20-%20Problem%20from%20Ust-Katav/solution.cpp) |
 | 2290D | [Letters Down](https://codeforces.com/contest/2290/problem/D) | Unrated | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2290/D%20-%20Letters%20Down/solution.cpp) |
 
 ### dfs and similar
