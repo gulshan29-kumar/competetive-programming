@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 628 | 31 |
+| 629 | 31 |
 
 ---
 
@@ -33,7 +33,7 @@
 - [graphs](#graphs) (10)
 - [greedy](#greedy) (307)
 - [hashing](#hashing) (4)
-- [implementation](#implementation) (168)
+- [implementation](#implementation) (169)
 - [math](#math) (263)
 - [number theory](#number-theory) (60)
 - [schedules](#schedules) (2)
@@ -1059,6 +1059,7 @@
 | 1084C | [The Fair Nut and String](https://codeforces.com/contest/1084/problem/C) | 1500 | [Java 21](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/1084/C%20-%20The%20Fair%20Nut%20and%20String/solution.java) |
 | 1095A | [Repeating Cipher](https://codeforces.com/contest/1095/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/1095/A%20-%20Repeating%20Cipher/solution.cpp) |
 | 1095B | [Array Stabilization](https://codeforces.com/contest/1095/problem/B) | 900 | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/1095/B%20-%20Array%20Stabilization/solution.cpp) |
+| 1095D | [Circular Dance](https://codeforces.com/contest/1095/problem/D) | 1600 | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/1095/D%20-%20Circular%20Dance/solution.cpp) |
 | 1155A | [Reverse a Substring](https://codeforces.com/contest/1155/problem/A) | 1000 | [Java 8](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/1155/A%20-%20Reverse%20a%20Substring/solution.java) |
 | 1323B | [Count Subrectangles](https://codeforces.com/contest/1323/problem/B) | 1500 | [Java 21](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/1323/B%20-%20Count%20Subrectangles/solution.java) |
 | 1332C | [K-Complete Word](https://codeforces.com/contest/1332/problem/C) | 1500 | [Java 21](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/1332/C%20-%20K-Complete%20Word/solution.java) |
