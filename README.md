@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 632 | 31 |
+| 633 | 31 |
 
 ---
 
@@ -14,7 +14,7 @@
 
 - [*special](#special) (2)
 - [2-sat](#2-sat) (1)
-- [Uncategorized](#uncategorized) (25)
+- [Uncategorized](#uncategorized) (26)
 - [binary search](#binary-search) (58)
 - [bitmasks](#bitmasks) (32)
 - [brute force](#brute-force) (108)
@@ -88,6 +88,7 @@
 | 2292C | [Finding Shapes in the Clouds](https://codeforces.com/contest/2292/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2292/C%20-%20Finding%20Shapes%20in%20the%20Clouds/solution.cpp) |
 | 2294A | [Domino String](https://codeforces.com/contest/2294/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2294/A%20-%20Domino%20String/solution.cpp) |
 | 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2294/B%20-%20Koshary%20II/solution.cpp) |
+| 2294C | [Double Split Experiment](https://codeforces.com/contest/2294/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2294/C%20-%20Double%20Split%20Experiment/solution.cpp) |
 
 ### binary search
 
