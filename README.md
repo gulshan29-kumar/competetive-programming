@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 634 | 31 |
+| 635 | 31 |
 
 ---
 
@@ -14,7 +14,7 @@
 
 - [*special](#special) (2)
 - [2-sat](#2-sat) (1)
-- [Uncategorized](#uncategorized) (26)
+- [Uncategorized](#uncategorized) (27)
 - [binary search](#binary-search) (58)
 - [bitmasks](#bitmasks) (32)
 - [brute force](#brute-force) (108)
@@ -66,6 +66,7 @@
 | 2102C | [Mex in the Grid](https://codeforces.com/contest/2102/problem/C) | Unrated | [Java 8](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2102/C%20-%20Mex%20in%20the%20Grid/solution.java) |
 | 2139C | [Cake Assignment](https://codeforces.com/contest/2139/problem/C) | Unrated | [Java 8](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2139/C%20-%20Cake%20Assignment/solution.java) |
 | 2166C | [Cyclic Merging](https://codeforces.com/contest/2166/problem/C) | Unrated | [Java 21](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2166/C%20-%20Cyclic%20Merging/solution.java) |
+| 2191C | [Sorting Game](https://codeforces.com/contest/2191/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2191/C%20-%20Sorting%20Game/solution.cpp) |
 | 2197C | [Game with a Fraction](https://codeforces.com/contest/2197/problem/C) | Unrated | [Java 21](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2197/C%20-%20Game%20with%20a%20Fraction/solution.java) |
 | 2256C | [Hot Potatoes at the Fairy Warehouse](https://codeforces.com/contest/2256/problem/C) | Unrated | [C++20 (GCC 13-64)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2256/C%20-%20Hot%20Potatoes%20at%20the%20Fairy%20Warehouse/solution.cpp) |
 | 2263A | [Min Max Game](https://codeforces.com/contest/2263/problem/A) | Unrated | [C++20 (GCC 13-64)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2263/A%20-%20Min%20Max%20Game/solution.cpp) |
