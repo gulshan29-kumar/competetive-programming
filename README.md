@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 641 | 31 |
+| 642 | 31 |
 
 ---
 
@@ -21,7 +21,7 @@
 - [chinese remainder theorem](#chinese-remainder-theorem) (1)
 - [combinatorics](#combinatorics) (26)
 - [constructive algorithms](#constructive-algorithms) (122)
-- [data structures](#data-structures) (62)
+- [data structures](#data-structures) (63)
 - [dfs and similar](#dfs-and-similar) (17)
 - [divide and conquer](#divide-and-conquer) (2)
 - [dp](#dp) (76)
@@ -38,7 +38,7 @@
 - [number theory](#number-theory) (60)
 - [schedules](#schedules) (2)
 - [shortest paths](#shortest-paths) (4)
-- [sortings](#sortings) (110)
+- [sortings](#sortings) (111)
 - [strings](#strings) (59)
 - [ternary search](#ternary-search) (1)
 - [trees](#trees) (12)
@@ -475,6 +475,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 276C | [Little Girl and Maximum Sum](https://codeforces.com/contest/276/problem/C) | 1500 | [Java 21](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/276/C%20-%20Little%20Girl%20and%20Maximum%20Sum/solution.java) |
+| 331A2 | [Oh Sweet Beaverette](https://codeforces.com/contest/331/problem/A2) | 1500 | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/331/A2%20-%20Oh%20Sweet%20Beaverette/solution.cpp) |
 | 845C | [Two TVs](https://codeforces.com/contest/845/problem/C) | 1500 | [Java 21](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/845/C%20-%20Two%20TVs/solution.java) |
 | 960B | [Minimize the error](https://codeforces.com/contest/960/problem/B) | 1500 | [Java 21](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/960/B%20-%20Minimize%20the%20error/solution.java) |
 | 1416A | [k-Amazing Numbers](https://codeforces.com/contest/1416/problem/A) | 1500 | [Java 21](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/1416/A%20-%20k-Amazing%20Numbers/solution.java) |
@@ -1590,6 +1591,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 276C | [Little Girl and Maximum Sum](https://codeforces.com/contest/276/problem/C) | 1500 | [Java 21](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/276/C%20-%20Little%20Girl%20and%20Maximum%20Sum/solution.java) |
+| 331A2 | [Oh Sweet Beaverette](https://codeforces.com/contest/331/problem/A2) | 1500 | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/331/A2%20-%20Oh%20Sweet%20Beaverette/solution.cpp) |
 | 845C | [Two TVs](https://codeforces.com/contest/845/problem/C) | 1500 | [Java 21](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/845/C%20-%20Two%20TVs/solution.java) |
 | 960B | [Minimize the error](https://codeforces.com/contest/960/problem/B) | 1500 | [Java 21](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/960/B%20-%20Minimize%20the%20error/solution.java) |
 | 976C | [Nested Segments](https://codeforces.com/contest/976/problem/C) | 1500 | [Java 21](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/976/C%20-%20Nested%20Segments/solution.java) |
