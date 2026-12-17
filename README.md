@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 646 | 32 |
+| 647 | 32 |
 
 ---
 
@@ -33,14 +33,14 @@
 - [graphs](#graphs) (11)
 - [greedy](#greedy) (310)
 - [hashing](#hashing) (4)
-- [implementation](#implementation) (174)
+- [implementation](#implementation) (175)
 - [math](#math) (268)
 - [number theory](#number-theory) (61)
-- [probabilities](#probabilities) (1)
+- [probabilities](#probabilities) (2)
 - [schedules](#schedules) (2)
 - [shortest paths](#shortest-paths) (4)
 - [sortings](#sortings) (111)
-- [strings](#strings) (60)
+- [strings](#strings) (61)
 - [ternary search](#ternary-search) (1)
 - [trees](#trees) (13)
 - [two pointers](#two-pointers) (44)
@@ -1075,6 +1075,7 @@
 | 331A1 | [Oh Sweet Beaverette](https://codeforces.com/contest/331/problem/A1) | 1400 | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/331/A1%20-%20Oh%20Sweet%20Beaverette/solution.cpp) |
 | 514A | [Chewbaсca and Number](https://codeforces.com/contest/514/problem/A) | 1200 | [Java 21](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/514/A%20-%20Chewba%D1%81ca%20and%20Number/solution.java) |
 | 791A | [Bear and Big Brother](https://codeforces.com/contest/791/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/791/A%20-%20Bear%20and%20Big%20Brother/solution.cpp) |
+| 930B | [Game with String](https://codeforces.com/contest/930/problem/B) | 1600 | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/930/B%20-%20Game%20with%20String/solution.cpp) |
 | 976C | [Nested Segments](https://codeforces.com/contest/976/problem/C) | 1500 | [Java 21](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/976/C%20-%20Nested%20Segments/solution.java) |
 | 1003C | [Intense Heat](https://codeforces.com/contest/1003/problem/C) | 1300 | [C++20 (GCC 13-64)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/1003/C%20-%20Intense%20Heat/solution.cpp) |
 | 1084C | [The Fair Nut and String](https://codeforces.com/contest/1084/problem/C) | 1500 | [Java 21](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/1084/C%20-%20The%20Fair%20Nut%20and%20String/solution.java) |
@@ -1587,6 +1588,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 107B | [Basketball Team](https://codeforces.com/contest/107/problem/B) | 1600 | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/107/B%20-%20Basketball%20Team/solution.cpp) |
+| 930B | [Game with String](https://codeforces.com/contest/930/problem/B) | 1600 | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/930/B%20-%20Game%20with%20String/solution.cpp) |
 
 ### schedules
 
@@ -1725,6 +1727,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 71A | [Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/71/A%20-%20Way%20Too%20Long%20Words/solution.cpp) |
+| 930B | [Game with String](https://codeforces.com/contest/930/problem/B) | 1600 | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/930/B%20-%20Game%20with%20String/solution.cpp) |
 | 1155A | [Reverse a Substring](https://codeforces.com/contest/1155/problem/A) | 1000 | [Java 8](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/1155/A%20-%20Reverse%20a%20Substring/solution.java) |
 | 1295C | [Obtain The String](https://codeforces.com/contest/1295/problem/C) | 1600 | [C++20 (GCC 13-64)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/1295/C%20-%20Obtain%20The%20String/solution.cpp) |
 | 1332C | [K-Complete Word](https://codeforces.com/contest/1332/problem/C) | 1500 | [Java 21](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/1332/C%20-%20K-Complete%20Word/solution.java) |
