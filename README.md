@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 648 | 32 |
+| 649 | 32 |
 
 ---
 
@@ -20,7 +20,7 @@
 - [brute force](#brute-force) (109)
 - [chinese remainder theorem](#chinese-remainder-theorem) (1)
 - [combinatorics](#combinatorics) (28)
-- [constructive algorithms](#constructive-algorithms) (122)
+- [constructive algorithms](#constructive-algorithms) (123)
 - [data structures](#data-structures) (63)
 - [dfs and similar](#dfs-and-similar) (17)
 - [divide and conquer](#divide-and-conquer) (2)
@@ -34,7 +34,7 @@
 - [greedy](#greedy) (310)
 - [hashing](#hashing) (4)
 - [implementation](#implementation) (175)
-- [math](#math) (269)
+- [math](#math) (270)
 - [number theory](#number-theory) (62)
 - [probabilities](#probabilities) (2)
 - [schedules](#schedules) (2)
@@ -472,6 +472,7 @@
 | 2285A | [Composite Permutation](https://codeforces.com/contest/2285/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2285/A%20-%20Composite%20Permutation/solution.cpp) |
 | 2290C | [Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2290/C%20-%20Books%20on%20a%20Shelf/solution.cpp) |
 | 2290F | [Value Counters](https://codeforces.com/contest/2290/problem/F) | Unrated | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2290/F%20-%20Value%20Counters/solution.cpp) |
+| 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.cpp) |
 
 ### data structures
 
@@ -1517,6 +1518,7 @@
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.cpp) |
 | 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.cpp) |
 | 2297B | [Cut by GCD](https://codeforces.com/contest/2297/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2297/B%20-%20Cut%20by%20GCD/solution.cpp) |
+| 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/gulshan29-kumar/competetive-programming/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.cpp) |
 
 ### number theory
 
